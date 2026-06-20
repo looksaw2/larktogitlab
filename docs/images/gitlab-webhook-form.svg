@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="820" viewBox="0 0 1180 820" role="img" aria-labelledby="title desc">
+  <title id="title">GitLab project webhook form</title>
+  <desc id="desc">Annotated GitLab webhook form showing URL and secret token fields.</desc>
+  <defs>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#1f2937" flood-opacity=".16"/>
+    </filter>
+    <marker id="arrow" markerWidth="14" markerHeight="14" refX="10" refY="7" orient="auto">
+      <path d="M 0 0 L 14 7 L 0 14 z" fill="#2563eb"/>
+    </marker>
+  </defs>
+  <rect width="1180" height="820" fill="#f6f7fb"/>
+  <rect x="70" y="42" width="1040" height="730" rx="8" fill="#fff" filter="url(#shadow)"/>
+  <text x="116" y="100" font-family="Arial, sans-serif" font-size="31" font-weight="700" fill="#111827">Add new webhook</text>
+  <text x="116" y="136" font-family="Arial, sans-serif" font-size="16" fill="#4b5563">Send GitLab Issue changes back to the Lark sync service.</text>
+  <text x="116" y="190" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#111827">URL</text>
+  <rect x="116" y="204" width="640" height="48" rx="6" fill="#fff" stroke="#2563eb" stroke-width="3"/>
+  <text x="136" y="234" font-family="Arial, sans-serif" font-size="15" fill="#1f2937">https://example.com/webhooks/gitlab</text>
+  <text x="116" y="284" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#111827">Secret token</text>
+  <rect x="116" y="298" width="640" height="48" rx="6" fill="#fff" stroke="#2563eb" stroke-width="3"/>
+  <text x="136" y="328" font-family="Arial, sans-serif" font-size="15" fill="#6b7280">Use a random value stored as GITLAB_WEBHOOK_SECRET</text>
+  <path d="M 780 225 C 845 224, 856 224, 912 224" fill="none" stroke="#2563eb" stroke-width="4" marker-end="url(#arrow)"/>
+  <rect x="908" y="186" width="168" height="76" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="3"/>
+  <text x="928" y="214" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#1d4ed8">填写回流地址</text>
+  <text x="928" y="239" font-family="Arial, sans-serif" font-size="13" fill="#1d4ed8">对应后端接口</text>
+  <path d="M 780 322 C 850 322, 858 322, 912 322" fill="none" stroke="#2563eb" stroke-width="4" marker-end="url(#arrow)"/>
+  <rect x="908" y="288" width="180" height="68" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="3"/>
+  <text x="928" y="315" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#1d4ed8">配置密钥</text>
+  <text x="928" y="339" font-family="Arial, sans-serif" font-size="13" fill="#1d4ed8">用于验签和防伪造</text>
+  <text x="116" y="400" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#111827">Trigger</text>
+  <rect x="116" y="430" width="18" height="18" rx="3" fill="#2563eb"/>
+  <path d="M 121 439 L 127 445 L 139 432" fill="none" stroke="#fff" stroke-width="3"/>
+  <text x="150" y="445" font-family="Arial, sans-serif" font-size="15" fill="#111827">Issue events</text>
+  <rect x="116" y="468" width="18" height="18" rx="3" fill="#fff" stroke="#9ca3af" stroke-width="2"/>
+  <text x="150" y="483" font-family="Arial, sans-serif" font-size="15" fill="#6b7280">Merge request events</text>
+  <rect x="116" y="506" width="18" height="18" rx="3" fill="#fff" stroke="#9ca3af" stroke-width="2"/>
+  <text x="150" y="521" font-family="Arial, sans-serif" font-size="15" fill="#6b7280">Pipeline events</text>
+  <rect x="116" y="568" width="18" height="18" rx="9" fill="#2563eb"/>
+  <circle cx="125" cy="577" r="5" fill="#fff"/>
+  <text x="150" y="583" font-family="Arial, sans-serif" font-size="15" fill="#111827">Enable SSL verification</text>
+  <rect x="116" y="648" width="154" height="44" rx="6" fill="#2563eb"/>
+  <text x="145" y="676" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#fff">Add webhook</text>
+</svg>

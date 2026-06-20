@@ -1,0 +1,14 @@
+{
+  "name": "lark-to-gitlab-mvp",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "start": "node src/server.js",
+    "worker": "node src/worker.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

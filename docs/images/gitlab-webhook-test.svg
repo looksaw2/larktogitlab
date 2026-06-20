@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="740" viewBox="0 0 1180 740" role="img" aria-labelledby="title desc">
+  <title id="title">GitLab webhook list and test button</title>
+  <desc id="desc">Annotated GitLab webhook list showing the test button and Issue events test option.</desc>
+  <defs>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#1f2937" flood-opacity=".16"/>
+    </filter>
+    <marker id="arrow" markerWidth="14" markerHeight="14" refX="10" refY="7" orient="auto">
+      <path d="M 0 0 L 14 7 L 0 14 z" fill="#059669"/>
+    </marker>
+  </defs>
+  <rect width="1180" height="740" fill="#f6f7fb"/>
+  <rect x="68" y="48" width="1044" height="640" rx="8" fill="#fff" filter="url(#shadow)"/>
+  <text x="112" y="108" font-family="Arial, sans-serif" font-size="31" font-weight="700" fill="#111827">Project webhooks</text>
+  <text x="112" y="144" font-family="Arial, sans-serif" font-size="16" fill="#4b5563">After adding the webhook, verify that GitLab can reach the service.</text>
+  <rect x="112" y="198" width="956" height="104" rx="8" fill="#f9fafb" stroke="#d1d5db"/>
+  <text x="138" y="236" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#111827">https://example.com/webhooks/gitlab</text>
+  <text x="138" y="266" font-family="Arial, sans-serif" font-size="14" fill="#6b7280">Issue events • SSL verification enabled</text>
+  <rect x="786" y="228" width="118" height="42" rx="6" fill="#fff" stroke="#9ca3af"/>
+  <text x="824" y="254" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#374151">Edit</text>
+  <rect x="922" y="228" width="118" height="42" rx="6" fill="#fff" stroke="#059669" stroke-width="3"/>
+  <text x="956" y="254" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#047857">Test</text>
+  <rect x="922" y="276" width="176" height="140" rx="7" fill="#fff" stroke="#d1d5db"/>
+  <rect x="936" y="294" width="148" height="34" rx="5" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="954" y="316" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#047857">Issue events</text>
+  <text x="954" y="356" font-family="Arial, sans-serif" font-size="14" fill="#374151">Push events</text>
+  <text x="954" y="390" font-family="Arial, sans-serif" font-size="14" fill="#374151">Pipeline events</text>
+  <path d="M 620 360 C 730 338, 815 280, 928 251" fill="none" stroke="#059669" stroke-width="4" marker-end="url(#arrow)"/>
+  <rect x="246" y="334" width="390" height="94" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="3"/>
+  <text x="270" y="364" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#047857">保存后点击 Test</text>
+  <text x="270" y="390" font-family="Arial, sans-serif" font-size="14" fill="#047857">选择 Issue events，确认后端收到请求并返回 2xx。</text>
+  <rect x="112" y="504" width="956" height="82" rx="8" fill="#f0fdf4" stroke="#bbf7d0"/>
+  <text x="138" y="538" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#166534">Expected result</text>
+  <text x="138" y="565" font-family="Arial, sans-serif" font-size="14" fill="#166534">The sync service logs a GitLab webhook request and stores a deduplicated callback event.</text>
+</svg>

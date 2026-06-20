@@ -1,0 +1,22 @@
+{
+  "projects": {
+    "数据平台": {
+      "gitlabProjectId": 12345,
+      "gitlabProjectPath": "group/data-platform"
+    }
+  },
+  "labels": {
+    "需求类型:功能": "type::feature",
+    "需求类型:缺陷": "type::bug",
+    "优先级:P0": "priority::P0",
+    "优先级:P1": "priority::P1",
+    "优先级:P2": "priority::P2",
+    "模块:导出": "module::export"
+  },
+  "users": {
+    "dev@example.com": {
+      "gitlabUserId": 42,
+      "gitlabUsername": "dev"
+    }
+  }
+}
